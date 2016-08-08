@@ -1,1 +1,2 @@
-Welcome to the hucksters wiki!
+
+Основной репозиторий всего проекта
